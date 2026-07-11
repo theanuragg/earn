@@ -44,7 +44,6 @@ yarn-error.log*
 
 # dotenv local files
 .env*.local
-.env
 
 # prisma migration
 prisma/migrations
@@ -72,3 +71,4 @@ local
 **/public/fallback-*.js
 # Sentry Config File
 .env.sentry-build-plugin
+config.bat
